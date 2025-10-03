@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TDMH_7S22_252_CINM_P1P3</string>
+
+    <string name="tex">OPERACIONES MATEMATICAS</string>
+    <string name="btn">SUMA</string>
+    <string name="btn1">RESTA</string>
+    <string name="btn2">MULTIPLICACION</string>
+    <string name="btn3">DIVISION</string>
+
+</resources>
